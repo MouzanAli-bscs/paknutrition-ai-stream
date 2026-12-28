@@ -1,0 +1,5 @@
+# CPU-only, no paid embedding service or vector database.
+streamlit>=1.45,<2
+numpy>=1.26.4,<3
+faiss-cpu>=1.9,<2
+groq>=1.0,<2
